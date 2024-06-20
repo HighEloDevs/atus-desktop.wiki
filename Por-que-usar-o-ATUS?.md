@@ -1,5 +1,7 @@
 # Exemplo
 
+Apresentamos aqui um exemplo onde o mesmo problema é solucionado usando programação em python com as mesmas ferramentas usadas pelo ATUS e depois a resolução pelo ATUS. 
+
 Em um experimento de posição de um objeto em função do tempo, um estudante obteve os seguintes dados:
 
 ##### Tabela 1 - Dados de posição em função do tempo onde u.a.1 e u.a.2 são unidades arbitrárias de tempo 1 e 2 respectivamente
