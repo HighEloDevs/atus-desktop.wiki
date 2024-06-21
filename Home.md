@@ -8,7 +8,7 @@ Para usar essa wiki, você pode navegar pelas barras laterais ou usar esse índi
 
 
 - [Instalação](https://github.com/HighEloDevs/Analysis-Tool-for-Undergrad-Students/wiki/Instala%C3%A7%C3%A3o)
-- Interface
+- [Interface](https://github.com/HighEloDevs/Analysis-Tool-for-Undergrad-Students/wiki/Interface)
 - Gráfico simples
 - Composição de gráficos
 - Calculadora de intervalos de confiança
