@@ -5,7 +5,7 @@
 
 O ATUS só possui instalador executável para Windows 10 e 11.
 
-Primeiro, baixe o executável [aqui](https://github.com/HighEloDevs/Analysis-Tool-for-Undergrad-Students/releases/tag/1.3.0)
+Primeiro, baixe o executável [aqui](https://github.com/HighEloDevs/Analysis-Tool-for-Undergrad-Students/releases/latest)
 
 ![image](https://github.com/HighEloDevs/Analysis-Tool-for-Undergrad-Students/assets/38392025/44ab1336-83bd-48ec-b118-8ee49b3c6672)
 ##### Figura 1 - Arquivos disponíveis para download. O arquivo executável está destacado em amarelo. Os outros arquivos contem o código para compilação local.
